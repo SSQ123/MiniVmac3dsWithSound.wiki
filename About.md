@@ -1,0 +1,1 @@
+Welcome to the Mini Vmac for 3ds with sound wiki! It's pretty much just Tarable Codes Mini Vmac emulator with sound. Same code just added sound support and maybe later I'll differentiate it more such as support for other models. Sounds like fun for me! Need to get Devkit Pro ARM 3ds so I can combine the files into a CIA and 3DSX file.
